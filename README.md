@@ -243,17 +243,17 @@ A secure password management application with search, visibility toggle, and res
 
 # 📊 GitHub Statistics
 
-<div align="center">
+<p align="center">
+  <img
+    width="49%"
+    src="https://github-readme-stats-sigma-five.vercel.app/api?username=MatrixShifter&show_icons=true&theme=transparent"
+  />
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=MatrixShift&show_icons=true&theme=transparent&hide_border=false&border_color=4FC3F7&title_color=4FC3F7&icon_color=4FC3F7&text_color=C9D1D9"/>
-
-<img width="49%" src="https://streak-stats.demolab.com?user=MatrixShift&theme=transparent&hide_border=false&border=4FC3F7&ring=4FC3F7&fire=58A6FF&currStreakLabel=4FC3F7"/>
-
-<br><br>
-
-<img width="42%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=MatrixShift&layout=compact&theme=transparent&hide_border=false&border_color=4FC3F7&title_color=4FC3F7&text_color=C9D1D9"/>
-
-</div>
+  <img
+    width="49%"
+    src="https://streak-stats.demolab.com?user=MatrixShifter&theme=transparent"
+  />
+</p>
 
 ---
 

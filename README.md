@@ -1,73 +1,78 @@
  <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=venom&height=250&color=0:050816,50:0B1B35,100:123B63&text=VINOTH&fontColor=FFFFFF&fontSize=75&fontAlignY=42&desc=ENGINEER%20%7C%20BUILDER%20%7C%20PROBLEM%20SOLVER&descSize=17&descAlignY=63&animation=fadeIn"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:050816,35:102A43,70:123B63,100:1565C0&height=250&section=header&text=MatrixShift&fontSize=68&fontColor=FFFFFF&fontAlignY=38&animation=fadeIn&desc=ENGINEER%20%7C%20BUILDER%20%7C%20PROBLEM%20SOLVER&descSize=17&descAlignY=60&descColor=B9E6FF"/>
 
 <br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=21&duration=2500&pause=800&color=4FC3F7&center=true&vCenter=true&width=800&lines=I+build+things+that+solve+real+problems.;Full+Stack+Developer+in+Progress.;Turning+Ideas+Into+Products.;Learning.+Building.+Iterating.;Founder+%7C+CAPZLOCK"/>
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=21&duration=2600&pause=900&color=4FC3F7&center=true&vCenter=true&width=850&lines=Building+Ideas+Into+Real+Products.;Full+Stack+Developer+in+Progress.;Founder+%7C+CAPZLOCK;Exploring+AI+%26+Software+Engineering.;Build.+Learn.+Improve."/>
 
 <br/><br/>
 
 <a href="https://github.com/MatrixShifter">
-<img src="https://img.shields.io/badge/GitHub-MatrixShifter-101827?style=for-the-badge&logo=github&logoColor=white"/>
+<img src="https://img.shields.io/badge/GitHub-MatrixShifter-0D1117?style=for-the-badge&logo=github&logoColor=4FC3F7"/>
 </a>
-<a href="https://leetcode.com/u/vinoth-2007/">
-<img src="https://img.shields.io/badge/LeetCode-Problem%20Solving-101827?style=for-the-badge&logo=leetcode&logoColor=FFA116"/>
+<a href="https://leetcode.com/u/MatrixShift/">
+<img src="https://img.shields.io/badge/LeetCode-MatrixShift-0D1117?style=for-the-badge&logo=leetcode&logoColor=FFA116"/>
 </a>
-<a href="https://www.linkedin.com/in/-vinoth-/">
-<img src="https://img.shields.io/badge/LinkedIn-Connect-101827?style=for-the-badge&logo=linkedin&logoColor=0A66C2"/>
+<a href="https://linkedin.com/in/-vinothv-">
+<img src="https://img.shields.io/badge/LinkedIn-Connect-0D1117?style=for-the-badge&logo=linkedin&logoColor=0A66C2"/>
 </a>
 
 <br/><br/>
 
-<img src="https://komarev.com/ghpvc/?username=MatrixShifter&style=flat-square&color=0E7490&label=PROFILE+VIEWS"/>
+<img src="https://komarev.com/ghpvc/?username=MatrixShifter&style=for-the-badge&color=1565C0&label=PROFILE+VIEWS"/>
 
 </div>
 
 ---
 
-## `01` — A little about me
+<h2 align="center">01 — WHO AM I?</h2>
 
 ```typescript
 const vinoth = {
-  role: "Computer Science Engineering Student",
-  identity: ["Developer", "Builder", "Entrepreneur"],
+    name: "Vinoth",
+    username: "MatrixShifter",
+    role: "Computer Science Engineering Student",
 
-  currentlyBuilding: "Real-world software products",
+    identity: [
+        "Developer",
+        "Builder",
+        "Entrepreneur"
+    ],
 
-  interests: [
-    "Full Stack Development",
-    "Artificial Intelligence",
-    "Backend Engineering",
-    "Problem Solving",
-    "System Design"
-  ],
+    interests: [
+        "Full Stack Development",
+        "Artificial Intelligence",
+        "Backend Engineering",
+        "Data Structures & Algorithms",
+        "System Design"
+    ],
 
-  workingOn: "CAPZLOCK",
+    building: "CAPZLOCK",
 
-  philosophy: "Build. Learn. Improve."
+    philosophy: "Build. Learn. Improve."
 };
 ```
 
-I'm a Computer Science Engineering student who enjoys turning ideas into useful digital products.
+I'm a Computer Science Engineering student passionate about building software that solves real-world problems.
 
-I work across frontend and backend development, build applications for real-world use cases, and continuously improve my problem-solving skills through Data Structures and Algorithms.
+I enjoy developing full-stack applications, exploring modern technologies, designing user experiences, and improving my problem-solving abilities.
 
-Beyond coding, I'm interested in product development, business, user experience, and understanding how technology can solve everyday problems.
+Beyond coding, I'm interested in product development, business, entrepreneurship, and understanding how technology creates value.
 
-**I don't just want to write code. I want to build things people actually use.**
+**My goal is simple: Build useful products, solve meaningful problems, and keep improving.**
 
 ---
 
-## `02` — What I work with
+<h2 align="center">02 — TECH STACK</h2>
 
 <div align="center">
 
-### Languages
+### Programming Languages
 
 <img src="https://skillicons.dev/icons?i=c,cpp,java,python,javascript,typescript&theme=dark"/>
 
-### Frontend
+### Frontend Development
 
 <img src="https://skillicons.dev/icons?i=html,css,react,vite,tailwind,bootstrap&theme=dark"/>
 
@@ -83,9 +88,13 @@ Beyond coding, I'm interested in product development, business, user experience,
 
 ---
 
-## `03` — Selected projects
+<h2 align="center">03 — THINGS I'VE BUILT</h2>
 
-A few things I've been building, experimenting with, and improving.
+<div align="center">
+
+*Turning ideas into working digital products.*
+
+</div>
 
 <table>
 <tr>
@@ -104,7 +113,7 @@ A travel planning platform designed to help budget travelers discover destinatio
 - Local discovery
 - Travel assistance
 
-**Stack:** Next.js · Supabase · Google Maps
+**Tech:** Next.js · Supabase · Google Maps
 
 </td>
 <td width="50%" valign="top">
@@ -115,14 +124,14 @@ A travel planning platform designed to help budget travelers discover destinatio
 
 **Football Merchandise Platform**
 
-An e-commerce platform for football merchandise with product discovery, team kits, promotional offers, and an admin management system.
+An e-commerce platform for football merchandise featuring team kits, accessories, product discovery, and an admin management system.
 
-- Product and category management
-- Team kits and offers
+- Product management
+- Team kits and categories
+- Promotional offers
 - Admin dashboard
-- Customer enquiries
 
-**Stack:** React · TypeScript · Supabase
+**Tech:** React · TypeScript · Supabase
 
 </td>
 </tr>
@@ -135,14 +144,14 @@ An e-commerce platform for football merchandise with product discovery, team kit
 
 **Online Cake Ordering Platform**
 
-A modern cake ordering experience that helps customers explore cake collections, customize selections, and place orders through a responsive interface.
+A modern online cake ordering experience where customers can explore cake collections, customize selections, and place orders.
 
 - Cake collections
 - Product discovery
 - Responsive shopping experience
-- Business management features
+- Business management
 
-**Stack:** React · TypeScript · Supabase
+**Tech:** React · TypeScript · Supabase
 
 </td>
 <td width="50%" valign="top">
@@ -153,14 +162,14 @@ A modern cake ordering experience that helps customers explore cake collections,
 
 **Wholesale Inventory Management**
 
-A business management system designed to simplify wholesale operations, store-wise stock tracking, payments, and reporting.
+A business management system designed to simplify wholesale operations, store-wise inventory, payments, and reporting.
 
-- Store-wise inventory
+- Store-wise stock management
 - Cash and partial payments
 - Historical transaction search
 - Business reports
 
-**Stack:** React · TypeScript · Supabase
+**Tech:** React · TypeScript · Supabase
 
 </td>
 </tr>
@@ -173,30 +182,30 @@ A business management system designed to simplify wholesale operations, store-wi
 
 **Cafe Website & Digital Menu**
 
-A modern digital presence for a cafe, showcasing its menu, offerings, and business information through a visually engaging website.
+A modern digital presence for a cafe, showcasing its menu, offerings, and business information through an engaging website.
 
-- Menu presentation
+- Digital menu presentation
 - Responsive design
-- Brand-focused UI
-- Customer information
+- Brand-focused interface
+- Business information
 
 </td>
 <td width="50%" valign="top">
 
-### 🧑‍💻 Developer Portfolio
+### 🧑‍💻 Personal Portfolio
 
 <img src="https://img.shields.io/badge/PERSONAL%20PROJECT-0F766E?style=flat-square"/>
 
-**Interactive Personal Portfolio**
+**Interactive Developer Portfolio**
 
-A personal portfolio showcasing my work, skills, experience, and ongoing journey as a developer.
+A personal portfolio showcasing my work, skills, experience, and developer journey.
 
 - Interactive 3D hero
 - Supabase-powered CMS
 - Admin content management
-- Responsive design
+- Responsive interface
 
-**Stack:** React · TypeScript · Three.js · Supabase
+**Tech:** React · TypeScript · Three.js · Supabase
 
 </td>
 </tr>
@@ -204,49 +213,53 @@ A personal portfolio showcasing my work, skills, experience, and ongoing journey
 
 ---
 
-## `04` — Building something of my own
+<h2 align="center">04 — BUILDING CAPZLOCK</h2>
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=rect&height=100&color=0:050816,100:123B63&text=CAPZLOCK&fontColor=FFFFFF&fontSize=43&fontAlignY=52"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&height=125&color=0:050816,50:102A43,100:1565C0&text=CAPZLOCK&fontSize=48&fontColor=FFFFFF&fontAlignY=48&desc=IDEAS%20INTO%20DIGITAL%20EXPERIENCES&descSize=14&descAlignY=75"/>
 
-### Turning ideas into digital experiences.
+### My entrepreneurial journey.
 
 </div>
 
-**CAPZLOCK** is my entrepreneurial journey into building digital solutions and products.
+**CAPZLOCK** is my business venture focused on building digital solutions, websites, and useful software products.
 
-My focus is on creating useful software, delivering digital experiences for businesses, and developing products that solve practical business problems.
+I'm interested in helping businesses improve their digital presence and creating products that solve practical business problems.
+
+**What I'm working towards:**
 
 - Digital product development
 - Business-focused web applications
 - Modern websites and user experiences
+- Practical software solutions
 - Building products with long-term value
 
-*Building with purpose. Growing through execution.*
+*Build with purpose. Grow through execution.*
 
 ---
 
-## `05` — The problem-solving side
+<h2 align="center">05 — THE PROBLEM SOLVING SIDE</h2>
 
 <div align="center">
 
-<a href="https://leetcode.com/u/vinoth-2007/">
-<img src="https://img.shields.io/badge/LeetCode-vinoth--2007-FFA116?style=for-the-badge&logo=leetcode&logoColor=black"/>
+<a href="https://leetcode.com/u/MatrixShift/">
+<img src="https://img.shields.io/badge/LeetCode-MatrixShift-FFA116?style=for-the-badge&logo=leetcode&logoColor=black"/>
 </a>
 
 <br/><br/>
 
-<img src="https://leetcard.jacoblin.cool/vinoth-2007?theme=dark&font=JetBrains%20Mono&ext=heatmap"/>
+<img width="90%" src="https://leetcard.jacoblin.cool/MatrixShift?theme=dark&font=JetBrains%20Mono&ext=heatmap"/>
 
 </div>
 
 I believe strong engineering starts with strong problem-solving fundamentals.
 
-Currently focusing on:
+**Currently practising:**
 
 - Arrays and Strings
-- Two Pointers and Sliding Window
+- Two Pointers
+- Sliding Window
 - Binary Search
 - Recursion and Backtracking
 - Trees and Graphs
@@ -254,7 +267,7 @@ Currently focusing on:
 
 ---
 
-## `06` — GitHub activity
+<h2 align="center">06 — GITHUB ACTIVITY</h2>
 
 <div align="center">
 
@@ -270,37 +283,41 @@ Currently focusing on:
 
 ---
 
-## `07` — What I'm focusing on now
+<h2 align="center">07 — CURRENTLY FOCUSED ON</h2>
 
 <div align="center">
 
-| Focus | Direction |
+| Area | Current Direction |
 |:---|:---|
-| 💻 Engineering | Building production-ready applications |
-| 🧠 DSA | Improving problem-solving consistency |
-| 🤖 AI | Exploring LLMs and Generative AI |
-| 🏗️ Architecture | Learning scalable backend systems |
-| 🚀 Entrepreneurship | Growing CAPZLOCK |
-| 📈 Growth | Improving every day |
+| 💻 Software Engineering | Production-ready applications |
+| 🧠 DSA | Consistent problem solving |
+| 🤖 Artificial Intelligence | LLMs and Generative AI |
+| 🏗 Backend Engineering | Scalable application architecture |
+| ☁️ Cloud Computing | Cloud fundamentals and deployment |
+| 🚀 Entrepreneurship | Building CAPZLOCK |
 
 </div>
 
 ---
 
-## `08` — Let's connect
+<h2 align="center">08 — LET'S CONNECT</h2>
+
+<div align="center">
 
 I'm always interested in connecting with developers, builders, founders, and people who enjoy creating meaningful things.
 
-<div align="center">
+<br/>
 
 <a href="https://github.com/MatrixShifter">
-<img src="https://img.shields.io/badge/GitHub-Connect-101827?style=for-the-badge&logo=github"/>
+<img src="https://img.shields.io/badge/GitHub-Follow-101827?style=for-the-badge&logo=github"/>
 </a>
-<a href="https://leetcode.com/u/vinoth-2007/">
-<img src="https://img.shields.io/badge/LeetCode-Follow-101827?style=for-the-badge&logo=leetcode&logoColor=FFA116"/>
+
+<a href="https://leetcode.com/u/MatrixShift/">
+<img src="https://img.shields.io/badge/LeetCode-Connect-101827?style=for-the-badge&logo=leetcode&logoColor=FFA116"/>
 </a>
-<a href="https://www.linkedin.com/in/-vinoth-/">
-<img src="https://img.shields.io/badge/LinkedIn-Let's%20Connect-101827?style=for-the-badge&logo=linkedin"/>
+
+<a href="https://linkedin.com/in/-vinothv-">
+<img src="https://img.shields.io/badge/LinkedIn-Let's%20Connect-101827?style=for-the-badge&logo=linkedin&logoColor=0A66C2"/>
 </a>
 
 </div>
@@ -309,12 +326,20 @@ I'm always interested in connecting with developers, builders, founders, and peo
 
 <div align="center">
 
-### A simple philosophy.
+### A SIMPLE PHILOSOPHY
 
-**Think deeply. Build consistently. Improve relentlessly.**
+**Think deeply.**
+
+**Build consistently.**
+
+**Improve relentlessly.**
 
 <br/>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=130&section=footer&color=0:050816,50:0B1B35,100:123B63"/>
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=19&duration=3000&pause=1200&color=4FC3F7&center=true&vCenter=true&width=600&lines=Keep+building.;Keep+learning.;Keep+moving+forward."/>
+
+<br/>
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:050816,35:102A43,70:123B63,100:1565C0&height=130&section=footer"/>
 
 </div>

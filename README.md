@@ -1,310 +1,306 @@
-<div align="center">
+ <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=blur&color=0:0F2027,50:203A43,100:2C5364&height=240&section=header&text=MatrixShift&fontSize=65&fontColor=4FC3F7&fontAlignY=40&desc=Software%20Engineer%20%7C%20Full%20Stack%20Developer%20%7C%20Problem%20Solver&descAlignY=65&descColor=A5D6FF"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=venom&height=250&color=0:050816,50:0B1B35,100:123B63&text=VINOTH&fontColor=FFFFFF&fontSize=75&fontAlignY=42&desc=ENGINEER%20%7C%20BUILDER%20%7C%20PROBLEM%20SOLVER&descSize=17&descAlignY=63&animation=fadeIn"/>
 
-<br>
+<br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=22&duration=3000&pause=900&color=4FC3F7&center=true&vCenter=true&width=900&lines=Build.+Learn.+Improve.;Full+Stack+Developer;Data+Structures+%26+Algorithms;Artificial+Intelligence+Explorer;Open+to+Software+Engineering+Internships"/>
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=21&duration=2500&pause=800&color=4FC3F7&center=true&vCenter=true&width=800&lines=I+build+things+that+solve+real+problems.;Full+Stack+Developer+in+Progress.;Turning+Ideas+Into+Products.;Learning.+Building.+Iterating.;Founder+%7C+CAPZLOCK"/>
 
-<br><br>
+<br/><br/>
 
-<a href="https://github.com/MatrixShift">
-<img src="https://img.shields.io/badge/GitHub-MatrixShift-0D1117?style=for-the-badge&logo=github&logoColor=4FC3F7"/>
+<a href="https://github.com/MatrixShifter">
+<img src="https://img.shields.io/badge/GitHub-MatrixShifter-101827?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
-
-<a href="https://leetcode.com/u/MatrixShift/">
-<img src="https://img.shields.io/badge/LeetCode-Profile-0D1117?style=for-the-badge&logo=leetcode&logoColor=FFA116"/>
+<a href="https://leetcode.com/u/vinoth-2007/">
+<img src="https://img.shields.io/badge/LeetCode-Problem%20Solving-101827?style=for-the-badge&logo=leetcode&logoColor=FFA116"/>
 </a>
-
 <a href="https://www.linkedin.com/in/-vinoth-/">
-<img src="https://img.shields.io/badge/LinkedIn-Connect-0D1117?style=for-the-badge&logo=linkedin&logoColor=0A66C2"/>
+<img src="https://img.shields.io/badge/LinkedIn-Connect-101827?style=for-the-badge&logo=linkedin&logoColor=0A66C2"/>
 </a>
 
-<img src="https://komarev.com/ghpvc/?username=MatrixShift&style=for-the-badge&color=4FC3F7"/>
+<br/><br/>
+
+<img src="https://komarev.com/ghpvc/?username=MatrixShifter&style=flat-square&color=0E7490&label=PROFILE+VIEWS"/>
 
 </div>
 
 ---
 
-# 👋 About Me
+## `01` — A little about me
 
-```cpp
-class Developer
-{
-public:
+```typescript
+const vinoth = {
+  role: "Computer Science Engineering Student",
+  identity: ["Developer", "Builder", "Entrepreneur"],
 
-    string name = "Vinoth";
+  currentlyBuilding: "Real-world software products",
 
-    string username = "MatrixShift";
+  interests: [
+    "Full Stack Development",
+    "Artificial Intelligence",
+    "Backend Engineering",
+    "Problem Solving",
+    "System Design"
+  ],
 
-    string role = "Computer Science Student";
+  workingOn: "CAPZLOCK",
 
-    vector<string> interests =
-    {
-        "Software Engineering",
-        "Backend Development",
-        "Artificial Intelligence",
-        "Cloud Computing",
-        "System Design"
-    };
-
-    string motto =
-    "Build. Learn. Improve.";
+  philosophy: "Build. Learn. Improve."
 };
 ```
 
-I'm a Computer Science Engineering student passionate about building software that solves real-world problems.
+I'm a Computer Science Engineering student who enjoys turning ideas into useful digital products.
 
-I enjoy designing clean applications, learning modern technologies, and strengthening my problem-solving skills through Data Structures & Algorithms.
+I work across frontend and backend development, build applications for real-world use cases, and continuously improve my problem-solving skills through Data Structures and Algorithms.
 
-Currently, I'm focused on building scalable full-stack applications, exploring Artificial Intelligence, and preparing for Software Engineering opportunities.
+Beyond coding, I'm interested in product development, business, user experience, and understanding how technology can solve everyday problems.
 
----
-
-# 💻 Tech Stack
-
-### Languages
-
-<p>
-<img src="https://skillicons.dev/icons?i=cpp,java,python,javascript,c&theme=dark"/>
-</p>
-
-### Frontend
-
-<p>
-<img src="https://skillicons.dev/icons?i=html,css,react,tailwind,bootstrap,vite&theme=dark"/>
-</p>
-
-### Backend
-
-<p>
-<img src="https://skillicons.dev/icons?i=nodejs,express,mongodb&theme=dark"/>
-</p>
-
-### Tools
-
-<p>
-<img src="https://skillicons.dev/icons?i=git,github,vscode,postman,figma,vercel,netlify&theme=dark"/>
-</p>
+**I don't just want to write code. I want to build things people actually use.**
 
 ---
 
-# 🚀 Featured Projects
-
-<table>
-
-<tr>
-
-<td width="50%">
-
-### 🌍 TripHubz
-
-<img src="https://img.shields.io/badge/Status-🚧%20Active-success?style=flat-square"/>
-
-AI-powered travel planning platform that helps travelers build optimized itineraries, discover hidden destinations, estimate budgets, and connect with local experiences.
-
-#### ✨ Highlights
-
-- 🤖 AI-powered itinerary generation
-- 💰 Budget optimization
-- 🗺️ Hidden destination discovery
-- 📍 Local travel assistance
-- 📱 Responsive UI
-
-#### 🛠️ Tech Stack
-
-<p>
-<img src="https://skillicons.dev/icons?i=react,nodejs,mongodb"/>
-</p>
-
-<p>
-<a href="YOUR_REPOSITORY">
-<img src="https://img.shields.io/badge/Source%20Code-181717?style=for-the-badge&logo=github"/>
-</a>
-
-<a href="YOUR_LIVE_DEMO">
-<img src="https://img.shields.io/badge/Live%20Demo-4FC3F7?style=for-the-badge&logo=vercel&logoColor=black"/>
-</a>
-</p>
-
-</td>
-
-<td width="50%">
-
-### 📸 Instagram Clone
-
-<img src="https://img.shields.io/badge/Status-✅%20Completed-blue?style=flat-square"/>
-
-A responsive Instagram-inspired application built to master component architecture, routing, state management, and REST API integration.
-
-#### ✨ Highlights
-
-- Responsive Design
-- REST APIs
-- Authentication UI
-- Modern React Architecture
-
-#### 🛠️ Tech Stack
-
-<p>
-<img src="https://skillicons.dev/icons?i=react,css,javascript"/>
-</p>
-
-<p>
-
-<a href="YOUR_REPOSITORY">
-<img src="https://img.shields.io/badge/Source%20Code-181717?style=for-the-badge&logo=github"/>
-</a>
-
-</p>
-
-</td>
-
-</tr>
-
-</table>
-
----
-
-<table>
-
-<tr>
-
-<td width="50%">
-
-### 💼 Portfolio Website
-
-<img src="https://img.shields.io/badge/Status-🚀%20Live-success?style=flat-square"/>
-
-Minimal developer portfolio focused on performance, accessibility, and responsive design.
-
-#### ✨ Highlights
-
-- Modern UI
-- Dark Theme
-- Responsive
-- Fast Loading
-
-#### 🛠️ Tech Stack
-
-<p>
-<img src="https://skillicons.dev/icons?i=html,css,javascript"/>
-</p>
-
-<p>
-
-<a href="YOUR_REPOSITORY">
-<img src="https://img.shields.io/badge/Source%20Code-181717?style=for-the-badge&logo=github"/>
-</a>
-
-<a href="YOUR_PORTFOLIO">
-<img src="https://img.shields.io/badge/Website-4FC3F7?style=for-the-badge"/>
-</a>
-
-</p>
-
-</td>
-
-<td width="50%">
-
-### 🔐 Password Manager
-
-<img src="https://img.shields.io/badge/Status-✅%20Completed-blue?style=flat-square"/>
-
-A secure password management application with search, visibility toggle, and responsive interface.
-
-#### ✨ Highlights
-
-- Password Search
-- Responsive UI
-- React State Management
-
-#### 🛠️ Tech Stack
-
-<p>
-<img src="https://skillicons.dev/icons?i=react,javascript"/>
-</p>
-
-<p>
-
-<a href="YOUR_REPOSITORY">
-<img src="https://img.shields.io/badge/Source%20Code-181717?style=for-the-badge&logo=github"/>
-</a>
-
-</p>
-
-</td>
-
-</tr>
-
-</table>
-
----
-
-# 📊 GitHub Statistics
-
-<p align="center">
-  <img
-    width="49%"
-    src="https://github-readme-stats-sigma-five.vercel.app/api?username=MatrixShifter&show_icons=true&theme=transparent"
-  />
-
-  <img
-    width="49%"
-    src="https://streak-stats.demolab.com?user=MatrixShifter&theme=transparent"
-  />
-</p>
-
----
-
-# 🎯 Current Focus
-
-- 🧠 Solving Data Structures & Algorithms every day
-- 🚀 Building production-ready full-stack applications
-- 🤖 Exploring Artificial Intelligence and LLMs
-- ☁️ Learning Cloud Computing fundamentals
-- 🏗 Understanding System Design concepts
-- 💼 Preparing for Software Engineering internships
-
----
-
-# 📚 Currently Learning
-
-- Graph Algorithms
-- Dynamic Programming
-- Backend Architecture
-- Artificial Intelligence
-- AWS Cloud
-- Docker
-- System Design
-
----
-
-# 🏆 Highlights
-
-- 💻 Building real-world full-stack applications
-- 📚 Continuous DSA practice
-- 🌍 Creator of **TripHubz**
-- 🤖 Exploring AI-powered applications
-- ☁️ Learning cloud technologies
-- 🚀 Passionate about solving meaningful problems
-
----
-
-# 📫 Connect With Me
+## `02` — What I work with
 
 <div align="center">
 
-<a href="https://github.com/MatrixShift">
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github"/>
+### Languages
+
+<img src="https://skillicons.dev/icons?i=c,cpp,java,python,javascript,typescript&theme=dark"/>
+
+### Frontend
+
+<img src="https://skillicons.dev/icons?i=html,css,react,vite,tailwind,bootstrap&theme=dark"/>
+
+### Backend & Database
+
+<img src="https://skillicons.dev/icons?i=nodejs,express,supabase,mongodb,postgres&theme=dark"/>
+
+### Tools & Platforms
+
+<img src="https://skillicons.dev/icons?i=git,github,vscode,postman,figma,vercel,netlify,cloudflare&theme=dark"/>
+
+</div>
+
+---
+
+## `03` — Selected projects
+
+A few things I've been building, experimenting with, and improving.
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### 🌍 TripHubz
+
+<img src="https://img.shields.io/badge/TRAVEL%20TECH-0D9488?style=flat-square"/>
+
+**Smart Budget Travel Planner**
+
+A travel planning platform designed to help budget travelers discover destinations, organize itineraries, estimate expenses, and explore local experiences.
+
+- Smart itinerary planning
+- Budget estimation
+- Local discovery
+- Travel assistance
+
+**Stack:** Next.js · Supabase · Google Maps
+
+</td>
+<td width="50%" valign="top">
+
+### ⚽ Simple Soccer Store
+
+<img src="https://img.shields.io/badge/ECOMMERCE-2563EB?style=flat-square"/>
+
+**Football Merchandise Platform**
+
+An e-commerce platform for football merchandise with product discovery, team kits, promotional offers, and an admin management system.
+
+- Product and category management
+- Team kits and offers
+- Admin dashboard
+- Customer enquiries
+
+**Stack:** React · TypeScript · Supabase
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 🎂 Happiee-Cakez
+
+<img src="https://img.shields.io/badge/FOOD%20TECH-DB2777?style=flat-square"/>
+
+**Online Cake Ordering Platform**
+
+A modern cake ordering experience that helps customers explore cake collections, customize selections, and place orders through a responsive interface.
+
+- Cake collections
+- Product discovery
+- Responsive shopping experience
+- Business management features
+
+**Stack:** React · TypeScript · Supabase
+
+</td>
+<td width="50%" valign="top">
+
+### 📦 RTR Management
+
+<img src="https://img.shields.io/badge/BUSINESS%20TECH-7C3AED?style=flat-square"/>
+
+**Wholesale Inventory Management**
+
+A business management system designed to simplify wholesale operations, store-wise stock tracking, payments, and reporting.
+
+- Store-wise inventory
+- Cash and partial payments
+- Historical transaction search
+- Business reports
+
+**Stack:** React · TypeScript · Supabase
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### ☕ Lachimolala Cafe
+
+<img src="https://img.shields.io/badge/CLIENT%20PROJECT-B45309?style=flat-square"/>
+
+**Cafe Website & Digital Menu**
+
+A modern digital presence for a cafe, showcasing its menu, offerings, and business information through a visually engaging website.
+
+- Menu presentation
+- Responsive design
+- Brand-focused UI
+- Customer information
+
+</td>
+<td width="50%" valign="top">
+
+### 🧑‍💻 Developer Portfolio
+
+<img src="https://img.shields.io/badge/PERSONAL%20PROJECT-0F766E?style=flat-square"/>
+
+**Interactive Personal Portfolio**
+
+A personal portfolio showcasing my work, skills, experience, and ongoing journey as a developer.
+
+- Interactive 3D hero
+- Supabase-powered CMS
+- Admin content management
+- Responsive design
+
+**Stack:** React · TypeScript · Three.js · Supabase
+
+</td>
+</tr>
+</table>
+
+---
+
+## `04` — Building something of my own
+
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=rect&height=100&color=0:050816,100:123B63&text=CAPZLOCK&fontColor=FFFFFF&fontSize=43&fontAlignY=52"/>
+
+### Turning ideas into digital experiences.
+
+</div>
+
+**CAPZLOCK** is my entrepreneurial journey into building digital solutions and products.
+
+My focus is on creating useful software, delivering digital experiences for businesses, and developing products that solve practical business problems.
+
+- Digital product development
+- Business-focused web applications
+- Modern websites and user experiences
+- Building products with long-term value
+
+*Building with purpose. Growing through execution.*
+
+---
+
+## `05` — The problem-solving side
+
+<div align="center">
+
+<a href="https://leetcode.com/u/vinoth-2007/">
+<img src="https://img.shields.io/badge/LeetCode-vinoth--2007-FFA116?style=for-the-badge&logo=leetcode&logoColor=black"/>
 </a>
 
-<a href="https://leetcode.com/u/MatrixShift/">
-<img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black"/>
-</a>
+<br/><br/>
 
+<img src="https://leetcard.jacoblin.cool/vinoth-2007?theme=dark&font=JetBrains%20Mono&ext=heatmap"/>
+
+</div>
+
+I believe strong engineering starts with strong problem-solving fundamentals.
+
+Currently focusing on:
+
+- Arrays and Strings
+- Two Pointers and Sliding Window
+- Binary Search
+- Recursion and Backtracking
+- Trees and Graphs
+- Dynamic Programming
+
+---
+
+## `06` — GitHub activity
+
+<div align="center">
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=MatrixShifter&show_icons=true&hide_border=true&bg_color=050816&title_color=4FC3F7&icon_color=4FC3F7&text_color=C9D1D9&rank_icon=github"/>
+
+<img width="49%" src="https://github-readme-streak-stats.herokuapp.com/?user=MatrixShifter&hide_border=true&background=050816&ring=4FC3F7&fire=4FC3F7&currStreakLabel=4FC3F7&sideLabels=C9D1D9&dates=8B949E"/>
+
+<br/><br/>
+
+<img width="90%" src="https://github-readme-activity-graph.vercel.app/graph?username=MatrixShifter&bg_color=050816&color=4FC3F7&line=2586C7&point=FFFFFF&area=true&hide_border=true&custom_title=Contribution%20Activity"/>
+
+</div>
+
+---
+
+## `07` — What I'm focusing on now
+
+<div align="center">
+
+| Focus | Direction |
+|:---|:---|
+| 💻 Engineering | Building production-ready applications |
+| 🧠 DSA | Improving problem-solving consistency |
+| 🤖 AI | Exploring LLMs and Generative AI |
+| 🏗️ Architecture | Learning scalable backend systems |
+| 🚀 Entrepreneurship | Growing CAPZLOCK |
+| 📈 Growth | Improving every day |
+
+</div>
+
+---
+
+## `08` — Let's connect
+
+I'm always interested in connecting with developers, builders, founders, and people who enjoy creating meaningful things.
+
+<div align="center">
+
+<a href="https://github.com/MatrixShifter">
+<img src="https://img.shields.io/badge/GitHub-Connect-101827?style=for-the-badge&logo=github"/>
+</a>
+<a href="https://leetcode.com/u/vinoth-2007/">
+<img src="https://img.shields.io/badge/LeetCode-Follow-101827?style=for-the-badge&logo=leetcode&logoColor=FFA116"/>
+</a>
 <a href="https://www.linkedin.com/in/-vinoth-/">
-<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin"/>
+<img src="https://img.shields.io/badge/LinkedIn-Let's%20Connect-101827?style=for-the-badge&logo=linkedin"/>
 </a>
 
 </div>
@@ -313,32 +309,12 @@ A secure password management application with search, visibility toggle, and res
 
 <div align="center">
 
-## 💭 Philosophy
+### A simple philosophy.
 
-> **Build with purpose.**
->
-> **Learn continuously.**
->
-> **Stay curious.**
->
-> **Show up every day.**
+**Think deeply. Build consistently. Improve relentlessly.**
 
-<br>
+<br/>
 
-> Success isn't built in one breakthrough.
->
-> It's built through hundreds of small improvements that no one sees.
->
-> Keep solving.
->
-> Keep building.
->
-> Keep learning.
->
-> **One day, success will have no choice but to find you. 🚀**
-
-<br>
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=120&section=footer"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&height=130&section=footer&color=0:050816,50:0B1B35,100:123B63"/>
 
 </div>
